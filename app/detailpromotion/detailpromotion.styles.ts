@@ -1,0 +1,177 @@
+import { StyleSheet } from "react-native";
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: "#f2f2f7",
+  },
+  backgroundImage: {
+    position: "absolute",
+    width: "100%",
+    height: "100%",
+    opacity: 0.1,
+  },
+  headerContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+    paddingHorizontal: 16,
+    paddingTop: 16,
+    paddingBottom: 12,
+    backgroundColor: "rgba(255, 255, 255, 0.95)",
+    borderBottomWidth: 1,
+    borderBottomColor: "#e5e5ea",
+    borderRadius:24,
+  },
+  backButton: {
+    width: 40,
+    height: 40,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  titleHeader: {
+    fontSize: 18,
+    fontWeight: "600",
+    color: "#1d1d1f",
+  },
+  placeholder: {
+    width: 40,
+  },
+  bodyContainer: {
+    flex: 1,
+    padding: 16,
+  },
+  promotionCard: {
+    backgroundColor: "rgba(255, 255, 255, 0.95)",
+    borderRadius: 20,
+    padding: 20,
+    marginBottom: 16,
+    shadowColor: "#000",
+    shadowOffset: {
+      width: 0,
+      height: 4,
+    },
+    shadowOpacity: 0.1,
+    shadowRadius: 12,
+    elevation: 8,
+  },
+  promotionHeader: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    marginBottom: 16,
+  },
+  iconContainer: {
+    width: 64,
+    height: 64,
+    borderRadius: 32,
+    backgroundColor: "rgba(255, 149, 0, 0.1)",
+    justifyContent: "center",
+    alignItems: "center",
+    marginRight: 16,
+  },
+  promotionInfo: {
+    flex: 1,
+  },
+  titleRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    flexWrap: "wrap",
+    marginBottom: 8,
+  },
+  promotionName: {
+    fontSize: 22,
+    fontWeight: "700",
+    color: "#1d1d1f",
+    flex: 1,
+  },
+  activeBadge: {
+    backgroundColor: "#34c759",
+    paddingHorizontal: 10,
+    paddingVertical: 4,
+    borderRadius: 12,
+    marginLeft: 8,
+  },
+  activeBadgeText: {
+    fontSize: 12,
+    color: "#fff",
+    fontWeight: "600",
+  },
+  promotionDescription: {
+    fontSize: 15,
+    color: "#8e8e93",
+    lineHeight: 22,
+  },
+  valueContainer: {
+    backgroundColor: "rgba(255, 149, 0, 0.1)",
+    borderRadius: 12,
+    padding: 16,
+    marginBottom: 16,
+    alignItems: "center",
+  },
+  valueText: {
+    fontSize: 24,
+    fontWeight: "700",
+    color: "#FF9500",
+  },
+  codeContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    backgroundColor: "#f2f2f7",
+    borderRadius: 12,
+    padding: 12,
+    marginBottom: 16,
+  },
+  codeLabel: {
+    fontSize: 14,
+    color: "#8e8e93",
+    marginRight: 8,
+  },
+  codeText: {
+    fontSize: 16,
+    fontWeight: "700",
+    color: "#ff7875",
+    fontFamily: "monospace",
+    letterSpacing: 1,
+  },
+  detailsContainer: {
+    borderTopWidth: 1,
+    borderTopColor: "#e5e5ea",
+    paddingTop: 16,
+  },
+  detailRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    marginBottom: 16,
+  },
+  detailLabel: {
+    fontSize: 15,
+    color: "#8e8e93",
+    marginLeft: 12,
+    minWidth: 100,
+  },
+  detailValue: {
+    fontSize: 15,
+    color: "#1d1d1f",
+    fontWeight: "500",
+    flex: 1,
+  },
+  errorText: {
+    fontSize: 16,
+    color: "#ff7875",
+    textAlign: "center",
+  },
+  retryButton: {
+    marginTop: 16,
+    paddingHorizontal: 24,
+    paddingVertical: 12,
+    backgroundColor: "#ff7875",
+    borderRadius: 8,
+  },
+  retryButtonText: {
+    color: "#fff",
+    fontWeight: "600",
+    fontSize: 16,
+  },
+});
+
